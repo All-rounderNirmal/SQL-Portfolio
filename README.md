@@ -1,4 +1,4 @@
-SQL Portfolio
+## SQL Portfolio
 
 Welcome to my SQL learning repository! This repository contains my SQL practice, queries, exercises, and hands-on examples as part of my journey toward Data Analytics and Data Science.
 
